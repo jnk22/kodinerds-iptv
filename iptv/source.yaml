@@ -130,6 +130,546 @@ radio:
         tvg_logo: https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/radio/u1tirol.png
         tvg_name: U1 Tirol
         url: https://live.u1-radio.at/stream.mp3
+      - group_title: Radio-AT
+        group_title_kodi: Österreich
+        name: Antenne HIT
+        quality: ''
+        radio: true
+        tvg_id: ''
+        tvg_logo: https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/radio/antennehit.png
+        tvg_name: Antenne HIT
+        url: https://onair.securestream.antennehit.at/anthit
+      - group_title: Radio-AT
+        group_title_kodi: Österreich
+        name: Antenne Österreich
+        quality: ''
+        radio: true
+        tvg_id: ''
+        tvg_logo: https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/radio/antenneoesterreich.png
+        tvg_name: Antenne Österreich
+        url: https://edge18.streamonkey.net/antoesterreich-live
+      - group_title: Radio-AT
+        group_title_kodi: Österreich
+        name: arabella HOT
+        quality: ''
+        radio: true
+        tvg_id: ''
+        tvg_logo: https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/radio/arabellahot.png
+        tvg_name: arabella HOT
+        url: https://frontend.streams.arabella.at/arabella-hot/stream/mp3?aggregator=arabella-playlistfile
+      - group_title: Radio-AT
+        group_title_kodi: Österreich
+        name: arabella MAGIC
+        quality: ''
+        radio: true
+        tvg_id: ''
+        tvg_logo: https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/radio/arabellamagic.png
+        tvg_name: arabella MAGIC
+        url: https://frontend.streams.arabella.at/arabella-magic?aggregator=radio-at
+      - group_title: Radio-AT
+        group_title_kodi: Österreich
+        name: Beats Radio Österreich
+        quality: ''
+        radio: true
+        tvg_id: ''
+        tvg_logo: https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/radio/beatsradiooesterreich.png
+        tvg_name: Beats Radio Österreich
+        url: https://stream.klassikradio.de/beats-at/aac-128/radiode
+      - group_title: Radio-AT
+        group_title_kodi: Österreich
+        name: ENERGY Österreich
+        quality: ''
+        radio: true
+        tvg_id: ''
+        tvg_logo: https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/radio/energyoesterreich.png
+        tvg_name: ENERGY Österreich
+        url: https://streaming.nrjaudio.fm/ouvfydoarp52
+      - group_title: Radio-AT
+        group_title_kodi: Österreich
+        name: ERF Süd
+        quality: ''
+        radio: true
+        tvg_id: ''
+        tvg_logo: https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/radio/erfsued.png
+        tvg_name: ERF Süd
+        url: https://erfradio.com/ERF_Sued
+      - group_title: Radio-AT
+        group_title_kodi: Österreich
+        name: Flash 90s
+        quality: ''
+        radio: true
+        tvg_id: ''
+        tvg_logo: https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/radio/flash90s.png
+        tvg_name: Flash 90s
+        url: https://stream.flash90s.at/flash90s/mp3-192/
+      - group_title: Radio-AT
+        group_title_kodi: Österreich
+        name: INFORADIO
+        quality: ''
+        radio: true
+        tvg_id: ''
+        tvg_logo: https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/radio/inforadio.png
+        tvg_name: INFORADIO
+        url: https://s35.derstream.net/inforadio.mp3
+      - group_title: Radio-AT
+        group_title_kodi: Österreich
+        name: jö.live
+        quality: ''
+        radio: true
+        tvg_id: ''
+        tvg_logo: https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/radio/joelive.png
+        tvg_name: jö.live
+        url: https://edge66.stream.maxfive.com/max5-joelive
+      - group_title: Radio-AT
+        group_title_kodi: Österreich
+        name: Klassik Radio Österreich
+        quality: ''
+        radio: true
+        tvg_id: ''
+        tvg_logo: https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/radio/klassikradiooesterreich.png
+        tvg_name: Klassik Radio Österreich
+        url: https://stream.klassikradio.de/atnational/mp3-192/
+      - group_title: Radio-AT
+        group_title_kodi: Österreich
+        name: LoungeFM
+        quality: ''
+        radio: true
+        tvg_id: ''
+        tvg_logo: https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/radio/loungefm.png
+        tvg_name: LoungeFM
+        url: https://s35.derstream.net/digital.mp3
+      - group_title: Radio-AT
+        group_title_kodi: Österreich
+        name: Mein Kinderradio
+        quality: ''
+        radio: true
+        tvg_id: ''
+        tvg_logo: https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/radio/meinkinderradio.png
+        tvg_name: Mein Kinderradio
+        url: https://stream01.zogl.net:8907/stream
+      - group_title: Radio-AT
+        group_title_kodi: Österreich
+        name: NOSTALGIE Österreich
+        quality: ''
+        radio: true
+        tvg_id: ''
+        tvg_logo: https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/radio/nostalgieoesterreich.png
+        tvg_name: NOSTALGIE Österreich
+        url: https://streaming.nrjaudio.fm/oubq44j25zuw?origine=radioat
+      - group_title: Radio-AT
+        group_title_kodi: Österreich
+        name: oe24 Radio
+        quality: ''
+        radio: true
+        tvg_id: ''
+        tvg_logo: https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/radio/oe24radio.png
+        tvg_name: oe24 Radio
+        url: https://edge69.streamonkey.net/oe24-live
+      - group_title: Radio-AT
+        group_title_kodi: Österreich
+        name: Radio 88.6
+        quality: ''
+        radio: true
+        tvg_id: ''
+        tvg_logo: https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/radio/radio886.png
+        tvg_name: Radio 88.6
+        url: https://frontend.streamonkey.net/radio886-onair/stream/mp3
+      - group_title: Radio-AT
+        group_title_kodi: Österreich
+        name: Radio Flamingo
+        quality: ''
+        radio: true
+        tvg_id: ''
+        tvg_logo: https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/radio/radioflamingo.png
+        tvg_name: Radio Flamingo
+        url: https://live.antenne.at/rf
+      - group_title: Radio-AT
+        group_title_kodi: Österreich
+        name: Radio GÖD
+        quality: ''
+        radio: true
+        tvg_id: ''
+        tvg_logo: https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/radio/radiogoed.png
+        tvg_name: Radio GÖD
+        url: https://radiogoed.securestream.kapper.net/stream
+      - group_title: Radio-AT
+        group_title_kodi: Österreich
+        name: radio klassik Stephansdom
+        quality: ''
+        radio: true
+        tvg_id: ''
+        tvg_logo: https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/radio/radioklassikstephansdom.png
+        tvg_name: radio klassik Stephansdom
+        url: http://radioklassikstephansdom.ice.infomaniak.ch/radioklassikstephansdom.mp3
+      - group_title: Radio-AT
+        group_title_kodi: Österreich
+        name: Radio Maria Österreich
+        quality: ''
+        radio: true
+        tvg_id: ''
+        tvg_logo: https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/radio/radiomariaoesterreich.png
+        tvg_name: Radio Maria Österreich
+        url: https://dreamsiteradiocp2.com/proxy/rmaustria1?mp=/stream
+      - group_title: Radio-AT
+        group_title_kodi: Österreich
+        name: Radio MediaMarkt
+        quality: ''
+        radio: true
+        tvg_id: ''
+        tvg_logo: https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/radio/radiomediamarkt.png
+        tvg_name: Radio MediaMarkt
+        url: https://listen.radiomax.technology/Radio_MediaMarkt_DAB
+      - group_title: Radio-AT
+        group_title_kodi: Österreich
+        name: Radio ONE
+        quality: ''
+        radio: true
+        tvg_id: ''
+        tvg_logo: https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/radio/radioone.png
+        tvg_name: Radio ONE
+        url: https://stream.radiotechnikum.at/RADIOONE
+      - group_title: Radio-AT
+        group_title_kodi: Österreich
+        name: Radio Rot Weiss Rot
+        quality: ''
+        radio: true
+        tvg_id: ''
+        tvg_logo: https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/radio/radiorotweissrot.png
+        tvg_name: Radio Rot Weiss Rot
+        url: https://secureonair.krone.at/rwr.aac
+      - group_title: Radio-AT
+        group_title_kodi: Österreich
+        name: Radio SOL
+        quality: ''
+        radio: true
+        tvg_id: ''
+        tvg_logo: https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/radio/radiosol.png
+        tvg_name: Radio SOL
+        url: https://stream.radiosol.at/webstream
+      - group_title: Radio-AT
+        group_title_kodi: Österreich
+        name: Radio VM1
+        quality: ''
+        radio: true
+        tvg_id: ''
+        tvg_logo: https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/radio/radiovm1.png
+        tvg_name: Radio VM1
+        url: https://radiovm1.fluidstream.eu/radiovm1.mp3
+      - group_title: Radio-AT
+        group_title_kodi: Österreich
+        name: Rock Antenne Österreich
+        quality: ''
+        radio: true
+        tvg_id: ''
+        tvg_logo: https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/radio/rockantenneoesterreich.png
+        tvg_name: Rock Antenne Österreich
+        url: https://s2-webradio.rockantenne.at/rockantenne-oesterreich/stream/mp3
+      - group_title: Radio-AT
+        group_title_kodi: Österreich
+        name: Servus Radio
+        quality: ''
+        radio: true
+        tvg_id: ''
+        tvg_logo: https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/radio/servusradio.png
+        tvg_name: Servus Radio
+        url: https://stream.servusradio.at/listen/servusradio/live128.mp3
+      - group_title: Radio-AT
+        group_title_kodi: Österreich
+        name: Super 80s
+        quality: ''
+        radio: true
+        tvg_id: ''
+        tvg_logo: https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/radio/super80s.png
+        tvg_name: Super 80s
+        url: https://secureonair.krone.at/super80s.aac
+      - group_title: Radio-AT
+        group_title_kodi: Österreich
+        name: Superfly
+        quality: ''
+        radio: true
+        tvg_id: ''
+        tvg_logo: https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/radio/superfly.png
+        tvg_name: Superfly
+        url: https://web.stream.superfly.fm/superfly-live
+      - group_title: Radio-AT
+        group_title_kodi: Österreich
+        name: WELLE 1
+        quality: ''
+        radio: true
+        tvg_id: ''
+        tvg_logo: https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/radio/welle1.png
+        tvg_name: WELLE 1
+        url: https://live.welle1.at:19000/live
+      - group_title: Radio-AT
+        group_title_kodi: Österreich
+        name: XXXLutz – Das Radio
+        quality: ''
+        radio: true
+        tvg_id: ''
+        tvg_logo: https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/radio/xxxlutzdasradio.png
+        tvg_name: XXXLutz – Das Radio
+        url: https://liferadio.streamabc.net/lfr_w97ylbvwcps_45m7-mp3-192-1637662
+      - group_title: Radio-AT
+        group_title_kodi: Österreich
+        name: Antenne Kärnten
+        quality: ''
+        radio: true
+        tvg_id: ''
+        tvg_logo: https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/radio/antennekaernten.png
+        tvg_name: Antenne Kärnten
+        url: http://live.antenne.at/ak
+      - group_title: Radio-AT
+        group_title_kodi: Österreich
+        name: Antenne Steiermark
+        quality: ''
+        radio: true
+        tvg_id: ''
+        tvg_logo: https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/radio/antennesteiermark.png
+        tvg_name: Antenne Steiermark
+        url: http://live.antenne.at/as
+      - group_title: Radio-AT
+        group_title_kodi: Österreich
+        name: Radio Grün Weiß
+        quality: ''
+        radio: true
+        tvg_id: ''
+        tvg_logo: https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/radio/radiogruenweiss.png
+        tvg_name: Radio Grün Weiß
+        url: http://live.gruen-weiss.at/rgw.mp3
+      - group_title: Radio-AT
+        group_title_kodi: Österreich
+        name: Radio Soundportal
+        quality: ''
+        radio: true
+        tvg_id: ''
+        tvg_logo: https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/radio/radiosoundportal.png
+        tvg_name: Radio Soundportal
+        url: https://rs8.stream24.net/radio-soundportal.mp3?ref=soundportal.at
+      - group_title: Radio-AT
+        group_title_kodi: Österreich
+        name: Rock FM
+        quality: ''
+        radio: true
+        tvg_id: ''
+        tvg_logo: https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/radio/rockfm.png
+        tvg_name: Rock FM
+        url: https://stream2.rockfm.at:8000/rockfm
+      - group_title: Radio-AT
+        group_title_kodi: Österreich
+        name: Antenne Niederösterreich
+        quality: ''
+        radio: true
+        tvg_id: ''
+        tvg_logo: https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/radio/antenneniederoesterreich.png
+        tvg_name: Antenne Niederösterreich
+        url: https://frontend.streamonkey.net/antniederoesterreich-live?aggregator=radiomapeu
+      - group_title: Radio-AT
+        group_title_kodi: Österreich
+        name: Eurodance X-Press
+        quality: ''
+        radio: true
+        tvg_id: ''
+        tvg_logo: https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/radio/eurodancexpress.png
+        tvg_name: Eurodance X-Press
+        url: https://secureonair.krone.at/eurodance.aac
+      - group_title: Radio-AT
+        group_title_kodi: Österreich
+        name: Pirate Radio
+        quality: ''
+        radio: true
+        tvg_id: ''
+        tvg_logo: https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/radio/pirateradio.png
+        tvg_name: Pirate Radio
+        url: https://secureonair.krone.at/pirate.aac
+      - group_title: Radio-AT
+        group_title_kodi: Österreich
+        name: OÖNow
+        quality: ''
+        radio: true
+        tvg_id: ''
+        tvg_logo: https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/radio/ooenow.png
+        tvg_name: OÖNow
+        url: https://stream.ooenow.at/live/mp3-192/radioat/
+      - group_title: Radio-AT
+        group_title_kodi: Österreich
+        name: Schlager Antenne
+        quality: ''
+        radio: true
+        tvg_id: ''
+        tvg_logo: https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/radio/schlagerantenne.png
+        tvg_name: Schlager Antenne
+        url: https://frontend.streamonkey.net/antschlager-live?aggregator=radiomapeu
+      - group_title: Radio-AT
+        group_title_kodi: Österreich
+        name: Radio Arabella Oberösterreich
+        quality: ''
+        radio: true
+        tvg_id: ''
+        tvg_logo: https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/radio/radioarabella.png
+        tvg_name: Radio Arabella Oberösterreich
+        url: https://frontend.streams.arabella.at/arabella-oberoesterreich?aggregator=tunein
+      - group_title: Radio-AT
+        group_title_kodi: Österreich
+        name: Radio Arabella Wien
+        quality: ''
+        radio: true
+        tvg_id: ''
+        tvg_logo: https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/radio/radioarabella.png
+        tvg_name: Radio Arabella Wien
+        url: https://frontend.streams.arabella.at/arabella-wien?aggregator=arabella-playlistfile
+      - group_title: Radio-AT
+        group_title_kodi: Österreich
+        name: Antenne Salzburg
+        quality: ''
+        radio: true
+        tvg_id: ''
+        tvg_logo: https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/radio/antennesalzburg.png
+        tvg_name: Antenne Salzburg
+        url: https://edge69.streamonkey.net/antsalzburg-live
+      - group_title: Radio-AT
+        group_title_kodi: Österreich
+        name: Life Radio Tirol
+        quality: ''
+        radio: true
+        tvg_id: ''
+        tvg_logo: https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/radio/liferadiotirol.png
+        tvg_name: Life Radio Tirol
+        url: https://stream.liferadio.tirol/live/mp3-192/link
+      - group_title: Radio-AT
+        group_title_kodi: Österreich
+        name: 80er90er MEGAMIX
+        quality: ''
+        radio: true
+        tvg_id: ''
+        tvg_logo: https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/radio/80er90ermegamix.png
+        tvg_name: 80er90er MEGAMIX
+        url: https://web.radio.antennevorarlberg.at/mm-80er90ermegamix
+      - group_title: Radio-AT
+        group_title_kodi: Österreich
+        name: Antenne Vorarlberg
+        quality: ''
+        radio: true
+        tvg_id: ''
+        tvg_logo: https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/radio/antennevorarlberg.png
+        tvg_name: Antenne Vorarlberg
+        url: https://web.radio.antennevorarlberg.at/av-live?aggregator=Radioplayer
+      - group_title: Radio-AT
+        group_title_kodi: Österreich
+        name: Antenne Vorarlberg Partymix
+        quality: ''
+        radio: true
+        tvg_id: ''
+        tvg_logo: https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/radio/antennevorarlbergpartymix.png
+        tvg_name: Antenne Vorarlberg Partymix
+        url: https://web.radio.antennevorarlberg.at/av-partymix
+      - group_title: Radio-AT
+        group_title_kodi: Österreich
+        name: AIR – Austrian International Radio
+        quality: ''
+        radio: true
+        tvg_id: ''
+        tvg_logo: https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/radio/airaustrianinternationalradio.png
+        tvg_name: AIR – Austrian International Radio
+        url: https://streamsrv-airradio.kechit.eu/128
+      - group_title: Radio-AT
+        group_title_kodi: Österreich
+        name: Antenne Wien
+        quality: ''
+        radio: true
+        tvg_id: ''
+        tvg_logo: https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/radio/antennewien.png
+        tvg_name: Antenne Wien
+        url: https://frontend.streamonkey.net/antwien-live?aggregator=radiomapeu
+      - group_title: Radio-AT
+        group_title_kodi: Österreich
+        name: ARBÖ Verkehrsradio
+        quality: ''
+        radio: true
+        tvg_id: ''
+        tvg_logo: https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/radio/arboeverkehrsradio.png
+        tvg_name: ARBÖ Verkehrsradio
+        url: http://live.datamatix.at:8022/
+      - group_title: Radio-AT
+        group_title_kodi: Österreich
+        name: City Jazz
+        quality: ''
+        radio: true
+        tvg_id: ''
+        tvg_logo: https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/radio/cityjazz.png
+        tvg_name: City Jazz
+        url: https://stream.radiotechnikum.at/CITYJAZZ
+      - group_title: Radio-AT
+        group_title_kodi: Österreich
+        name: CITY23
+        quality: ''
+        radio: true
+        tvg_id: ''
+        tvg_logo: https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/radio/city23.png
+        tvg_name: CITY23
+        url: https://edge61.stream.maxfive.com/max5-city23
+      - group_title: Radio-AT
+        group_title_kodi: Österreich
+        name: METAL Radio
+        quality: ''
+        radio: true
+        tvg_id: ''
+        tvg_logo: https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/radio/metalradio.png
+        tvg_name: METAL Radio
+        url: https://stream.radiotechnikum.at/METALRadio
+      - group_title: Radio-AT
+        group_title_kodi: Österreich
+        name: NOW Radio
+        quality: ''
+        radio: true
+        tvg_id: ''
+        tvg_logo: https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/radio/nowradio.png
+        tvg_name: NOW Radio
+        url: https://stream.erf.at:8443/nowradio_192
+      - group_title: Radio-AT
+        group_title_kodi: Österreich
+        name: Radio Fantasy Wien
+        quality: ''
+        radio: true
+        tvg_id: ''
+        tvg_logo: https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/radio/radiofantasywien.png
+        tvg_name: Radio Fantasy Wien
+        url: https://play.radio-fantasy.at/megaradiomix-wien/mp3-320/
+      - group_title: Radio-AT
+        group_title_kodi: Österreich
+        name: Radio Radieschen
+        quality: ''
+        radio: true
+        tvg_id: ''
+        tvg_logo: https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/radio/radioradieschen.png
+        tvg_name: Radio Radieschen
+        url: https://radioradieschen.stream.kapper.net/radioradieschen
+      - group_title: Radio-AT
+        group_title_kodi: Österreich
+        name: Radio Weanarisch g’spielt
+        quality: ''
+        radio: true
+        tvg_id: ''
+        tvg_logo: https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/radio/radioweanarischgspielt.png
+        tvg_name: Radio Weanarisch g’spielt
+        url: https://radiovm1.fluidstream.eu/weanarisch
+      - group_title: Radio-AT
+        group_title_kodi: Österreich
+        name: Sout al Khaleej
+        quality: ''
+        radio: true
+        tvg_id: ''
+        tvg_logo: https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/radio/soutalkhaleej.png
+        tvg_name: Sout al Khaleej
+        url: https://live.kwikmotion.com/qmcslkrradiolive/slkrradio/playlist.m3u8
+      - group_title: Radio-AT
+        group_title_kodi: Österreich
+        name: YU Radio
+        quality: ''
+        radio: true
+        tvg_id: ''
+        tvg_logo: https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/radio/yuradio.png
+        tvg_name: YU Radio
+        url: https://stream.radiotechnikum.at/YURADIO        
     ch:
       id: 3
       streams:
