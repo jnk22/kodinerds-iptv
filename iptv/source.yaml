@@ -1002,15 +1002,6 @@ radio:
         url: http://mdr-284320-0.cast.mdr.de/mdr/284320/0/mp3/high/stream.mp3
       - group_title: Radio-DE
         group_title_kodi: Deutschland
-        name: MDR KLASSIK
-        quality: ''
-        radio: true
-        tvg_id: ''
-        tvg_logo: https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/radio/mdrklassik.png
-        tvg_name: MDR KLASSIK
-        url: http://mdr-284350-0.cast.mdr.de/mdr/284350/0/mp3/high/stream.mp3
-      - group_title: Radio-DE
-        group_title_kodi: Deutschland
         name: MDR KULTUR
         quality: ''
         radio: true
@@ -1119,15 +1110,6 @@ radio:
         url: https://dispatcher.rndfnk.com/ndr/ndr903/hamburg/mp3/128/stream.mp3
       - group_title: Radio-DE
         group_title_kodi: Deutschland
-        name: NDR Blue
-        quality: ''
-        radio: true
-        tvg_id: ''
-        tvg_logo: https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/radio/ndrblue.png
-        tvg_name: NDR Blue
-        url: https://dispatcher.rndfnk.com/ndr/ndrblue/live/mp3/128/stream.mp3
-      - group_title: Radio-DE
-        group_title_kodi: Deutschland
         name: NDR Info
         quality: ''
         radio: true
@@ -1137,15 +1119,6 @@ radio:
         url: https://dispatcher.rndfnk.com/ndr/ndrinfo/niedersachsen/mp3/128/stream.mp3
       - group_title: Radio-DE
         group_title_kodi: Deutschland
-        name: NDR Info Spezial
-        quality: ''
-        radio: true
-        tvg_id: ''
-        tvg_logo: https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/radio/ndrinfospezial.png
-        tvg_name: NDR Info Spezial
-        url: https://dispatcher.rndfnk.com/ndr/ndrinfospezial/live/mp3/128/stream.mp3
-      - group_title: Radio-DE
-        group_title_kodi: Deutschland
         name: NDR kultur
         quality: ''
         radio: true
@@ -1153,15 +1126,6 @@ radio:
         tvg_logo: https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/radio/ndrkultur.png
         tvg_name: NDR kultur
         url: https://dispatcher.rndfnk.com/ndr/ndrkultur/live/mp3/128/stream.mp3
-      - group_title: Radio-DE
-        group_title_kodi: Deutschland
-        name: NDR Schlager
-        quality: ''
-        radio: true
-        tvg_id: ''
-        tvg_logo: https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/radio/ndrschlager.png
-        tvg_name: NDR Schlager
-        url: https://dispatcher.rndfnk.com/ndr/ndrschlager/live/mp3/128/stream.mp3
       - group_title: Radio-DE
         group_title_kodi: Deutschland
         name: Neue Hoffnung
@@ -2590,15 +2554,6 @@ radio:
         url: https://dispatcher.rndfnk.com/swr/swr4/rp/mp3/128/stream.mp3
       - group_title: Radio-DE
         group_title_kodi: Deutschland
-        name: UNSERDING
-        quality: ''
-        radio: true
-        tvg_id: ''
-        tvg_logo: https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/radio/unserding.png
-        tvg_name: UNSERDING
-        url: http://liveradio.sr.de/sr/ud/mp3/128/stream.mp3
-      - group_title: Radio-DE
-        group_title_kodi: Deutschland
         name: WDR 2
         quality: ''
         radio: true
@@ -2633,15 +2588,6 @@ radio:
         tvg_logo: https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/radio/wdr5.png
         tvg_name: WDR 5
         url: http://wdr-wdr5-live.icecast.wdr.de/wdr/wdr5/live/mp3/128/stream.mp3
-      - group_title: Radio-DE
-        group_title_kodi: Deutschland
-        name: YOU FM
-        quality: ''
-        radio: true
-        tvg_id: ''
-        tvg_logo: https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/radio/youfm.png
-        tvg_name: YOU FM
-        url: https://dispatcher.rndfnk.com/hr/youfm/live/mp3/128/stream.mp3
       - group_title: Radio-DE
         group_title_kodi: Deutschland
         name: Radio 21 Hannover
@@ -5110,39 +5056,21 @@ tv:
         url: https://d287776cjxyfeq.cloudfront.net/out/v1/08823cd7fba74508a5a577fd51dc41f6/index.m3u8
       - group_title: IPTV-DE
         group_title_kodi: Spartenprogramm
-        name: ARD-alpha
-        quality: hd
-        radio: false
-        tvg_id: ARD-alpha.de
-        tvg_logo: https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/ardalpha.png
-        tvg_name: ARD-alpha
-        url: https://mcdn.br.de/br/fs/ard_alpha/hls/de/master.m3u8
-      - group_title: IPTV-DE
-        group_title_kodi: Spartenprogramm
-        name: one HD
-        quality: hd
-        radio: false
-        tvg_id: One.de
-        tvg_logo: https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/onehd.png
-        tvg_name: one HD
-        url: https://mcdn-one.ard.de/ardone/hls/master.m3u8
-      - group_title: IPTV-DE
-        group_title_kodi: Spartenprogramm
-        name: ZDFneo HD
+        name: neo HD
         quality: hd
         radio: false
         tvg_id: ZDFneo.de
-        tvg_logo: https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/zdfneohd.png
-        tvg_name: ZDFneo HD
+        tvg_logo: https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/neo.png
+        tvg_name: neo HD
         url: https://zdf-hls-16.akamaized.net/hls/live/2016499/de/veryhigh/master.m3u8
       - group_title: IPTV-DE
         group_title_kodi: Spartenprogramm
-        name: ZDFinfo HD
+        name: INFO HD
         quality: hd
         radio: false
         tvg_id: ZDFinfo.de
-        tvg_logo: https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/zdfinfohd.png
-        tvg_name: ZDFinfo HD
+        tvg_logo: https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/info.png
+        tvg_name: INFO HD
         url: https://zdf-hls-17.akamaized.net/hls/live/2016500/de/veryhigh/master.m3u8
       - group_title: IPTV-DE
         group_title_kodi: Spartenprogramm
@@ -5162,15 +5090,6 @@ tv:
         tvg_logo: https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/phoenix.png
         tvg_name: phoenix HD
         url: https://zdf-hls-19.akamaized.net/hls/live/2016502/de/veryhigh/master.m3u8
-      - group_title: IPTV-DE
-        group_title_kodi: Nachrichten
-        name: tagesschau24
-        quality: hd
-        radio: false
-        tvg_id: tagesschau24.de
-        tvg_logo: https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/tagesschau24.png
-        tvg_name: tagesschau24
-        url: https://tagesschau.akamaized.net/hls/live/2020115/tagesschau/tagesschau_1/master.m3u8
       - group_title: IPTV-DE
         group_title_kodi: Nachrichten;Dokumentationen
         name: WELT
